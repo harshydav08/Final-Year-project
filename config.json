@@ -2,30 +2,30 @@
     "email": {
         "smtp_server": "smtp.gmail.com",
         "smtp_port": 587,
-        "sender_email": "your_email@gmail.com",
-        "sender_password": "your_app_password_here",
+        "sender_email": "student.alert.unauthorize@gmail.com",
+        "sender_password": "dkxe buox mhis hyyo",
         "alert_subject": "Unauthorized Student Alert - {section}"
     },
     "departments": {
         "CS": {
             "name": "Computer Science",
-            "hod_email": "cs.hod@piet.edu",
-            "dy_hod_email": "cs.dyhod@piet.edu"
+            "hod_email": "hay080104@gmail.com",
+            "dy_hod_email": "hay080104@gmail.com"
         },
         "IT": {
             "name": "Information Technology",
-            "hod_email": "it.hod@piet.edu",
-            "dy_hod_email": "it.dyhod@piet.edu"
+            "hod_email": "hay080104@gmail.com",
+            "dy_hod_email": "hay080104@gmail.com"
         },
         "EC": {
             "name": "Electronics & Communication",
-            "hod_email": "ec.hod@piet.edu",
-            "dy_hod_email": "ec.dyhod@piet.edu"
+            "hod_email": "hay080104@gmail.com",
+            "dy_hod_email": "hay080104@gmail.com"
         },
         "ME": {
             "name": "Mechanical Engineering",
-            "hod_email": "me.hod@piet.edu",
-            "dy_hod_email": "me.dyhod@piet.edu"
+            "hod_email": "hay080104@gmail.com",
+            "dy_hod_email": "hay080104@gmail.com"
         }
     },
     "system": {
@@ -38,6 +38,6 @@
     "default_admin": {
         "username": "admin",
         "password": "admin123",
-        "email": "admin@piet.edu"
+        "email": "hay080104@gmail.com"
     }
 }
